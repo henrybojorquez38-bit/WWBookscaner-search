@@ -1,0 +1,8 @@
+{
+  "name": "WWBookscaner-search",
+  "description": " buscador en la web https://es.wikipedia.org/w/api.php http://google.com/search navegador de la web la misma información de Google al buscar páginas web en la barra de buscador pero con información  de librería enciclopedia wwbookscaner-search",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

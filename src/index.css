@@ -1,0 +1,391 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-serif: 'Instrument Serif', 'Lora', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+  }
+}
+
+.font-instrument {
+  font-family: 'Instrument Serif', Georgia, serif;
+}
+
+/* WWBOOKSCANR Signature Crimson Aesthetic */
+.bg-crimson-radial {
+  background: radial-gradient(circle at center, #FF1744 0%, #FF0033 45%, #B70025 100%);
+}
+
+/* White-Khaki Parchment Gradient */
+.bg-khaki-paper {
+  background: radial-gradient(circle at 50% 24%, #fffef9 0%, #f5ebd4 52%, #dfd0ab 100%);
+}
+
+/* Cyberpunk Purple Matrix Telemetry */
+.bg-cyber-purple {
+  background: radial-gradient(circle at 50% 28%, #26074a 0%, #120426 50%, #060110 100%);
+}
+
+/* Inferno Magma Hellscape */
+.bg-inferno-hell {
+  background: radial-gradient(ellipse at 50% 105%, #7c1905 0%, #3a0902 38%, #140202 74%, #070101 100%);
+}
+
+/* Bio-Cyber Dark Green & Neon Cyan */
+.bg-bio-cyber {
+  background: radial-gradient(circle at 50% 30%, #05352d 0%, #021c18 48%, #010d0b 100%);
+}
+
+.ww-glow-title {
+  text-shadow: 0 0 25px rgba(255, 255, 255, 0.95), 0 0 50px #FF0033, 0 0 80px rgba(255, 0, 51, 0.6);
+}
+
+.ww-glow-purple {
+  text-shadow: 0 0 22px rgba(232, 121, 249, 0.9), 0 0 48px rgba(168, 85, 247, 0.75);
+}
+
+.ww-glow-inferno {
+  text-shadow: 0 0 22px rgba(253, 186, 116, 0.95), 0 0 48px rgba(234, 88, 12, 0.85), 0 0 80px rgba(220, 38, 38, 0.6);
+}
+
+.ww-glow-cyan {
+  text-shadow: 0 0 20px rgba(45, 212, 191, 0.92), 0 0 46px rgba(6, 182, 212, 0.7), 0 0 76px rgba(16, 185, 129, 0.5);
+}
+
+.ww-search-glow {
+  box-shadow: 0 0 35px rgba(255, 255, 255, 0.45), 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+.theme-crimson {
+  background: radial-gradient(circle at center, #FF1744 0%, #FF0033 45%, #B70025 100%);
+  color: #ffffff;
+}
+
+/* White Neon Globe, Dragon & Four-Pointed Stars Background Effects */
+@keyframes ww-star-twinkle {
+  0%, 100% {
+    transform: translate(-50%, -50%) scale(0.92);
+    opacity: 0.65;
+  }
+  50% {
+    transform: translate(-50%, -50%) scale(1.12);
+    opacity: 1;
+  }
+}
+
+@keyframes ww-globe-breathe {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.52;
+  }
+  50% {
+    transform: scale(1.018);
+    opacity: 0.62;
+  }
+}
+
+@keyframes ww-dragon-pulse {
+  0%, 100% {
+    filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.7)) drop-shadow(0 3px 10px rgba(0, 0, 0, 0.65));
+  }
+  50% {
+    filter: drop-shadow(0 0 14px rgba(255, 255, 255, 0.95)) drop-shadow(0 3px 14px rgba(0, 0, 0, 0.8));
+  }
+}
+
+@keyframes ww-radar-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes ww-nebula-drift {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(18px, -14px, 0) scale(1.06);
+  }
+}
+
+.ww-neon-globe-float {
+  filter: drop-shadow(0 0 12px rgba(255, 255, 255, 0.85))
+    drop-shadow(0 0 28px rgba(255, 255, 255, 0.45));
+  animation: ww-globe-breathe 7s ease-in-out infinite;
+}
+
+.ww-dragon-wrap {
+  animation: ww-dragon-pulse 6s ease-in-out infinite;
+}
+
+.ww-radar-spin-slow {
+  animation: ww-radar-spin 36s linear infinite;
+  transform-origin: center;
+}
+
+.ww-radar-spin-reverse {
+  animation: ww-radar-spin 26s linear infinite reverse;
+  transform-origin: center;
+}
+
+.ww-nebula-drift {
+  animation: ww-nebula-drift 16s ease-in-out infinite;
+}
+
+.ww-neon-star {
+  transform: translate(-50%, -50%);
+  filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.98))
+    drop-shadow(0 0 16px rgba(255, 255, 255, 0.78))
+    drop-shadow(0 0 28px rgba(255, 255, 255, 0.45));
+  animation-name: ww-star-twinkle;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ww-neon-globe-float,
+  .ww-dragon-wrap,
+  .ww-radar-spin-slow,
+  .ww-radar-spin-reverse,
+  .ww-nebula-drift,
+  .ww-neon-star {
+    animation: none;
+  }
+}
+
+.theme-crimson .wiki-content h2,
+.theme-crimson .wiki-content h3 {
+  color: #FF0033;
+}
+
+.theme-crimson .wiki-content a {
+  color: #FF0033;
+  text-decoration-color: rgba(255, 0, 51, 0.3);
+}
+.theme-crimson .wiki-content a:hover {
+  color: #CC0000;
+  text-decoration-color: #CC0000;
+}
+
+/* Custom scrollbar for clean aesthetics */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(160, 160, 160, 0.3);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(140, 140, 140, 0.5);
+}
+
+/* Styling for parsed Wikipedia HTML content */
+.wiki-content {
+  color: inherit;
+  line-height: 1.8;
+}
+
+.wiki-content p {
+  margin-bottom: 1.25rem;
+}
+
+.wiki-content h2 {
+  font-family: var(--font-serif);
+  font-size: 1.65rem;
+  font-weight: 600;
+  margin-top: 2.5rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+.theme-dark .wiki-content h2 {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.wiki-content h3 {
+  font-family: var(--font-serif);
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-top: 1.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.wiki-content h4, .wiki-content h5, .wiki-content h6 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-top: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.wiki-content a {
+  color: #0284c7;
+  text-decoration: underline;
+  text-decoration-color: rgba(2, 132, 199, 0.3);
+  text-underline-offset: 3px;
+  transition: all 0.15s ease;
+}
+.wiki-content a:hover {
+  color: #0369a1;
+  text-decoration-color: #0369a1;
+}
+.theme-dark .wiki-content a {
+  color: #38bdf8;
+  text-decoration-color: rgba(56, 189, 248, 0.3);
+}
+.theme-dark .wiki-content a:hover {
+  color: #7dd3fc;
+  text-decoration-color: #7dd3fc;
+}
+
+.wiki-content ul {
+  list-style-type: disc;
+  margin-left: 1.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.wiki-content ol {
+  list-style-type: decimal;
+  margin-left: 1.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.wiki-content li {
+  margin-bottom: 0.35rem;
+}
+
+.wiki-content blockquote {
+  padding-left: 1.25rem;
+  margin: 1.5rem 0;
+  font-style: italic;
+  border-left: 3px solid rgba(160, 140, 120, 0.4);
+}
+
+.wiki-content table {
+  margin: 1.5rem 0;
+  max-width: 100%;
+  overflow-x: auto;
+  display: block;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+}
+
+.wiki-content table th,
+.wiki-content table td {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+}
+.theme-dark .wiki-content table th,
+.theme-dark .wiki-content table td {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.wiki-content table th {
+  background-color: rgba(0, 0, 0, 0.04);
+  font-weight: 600;
+}
+.theme-dark .wiki-content table th {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.wiki-content .infobox {
+  float: right;
+  clear: right;
+  margin: 0 0 1.25rem 1.5rem;
+  padding: 0.75rem;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  background-color: rgba(0, 0, 0, 0.02);
+  border-radius: 0.5rem;
+  max-width: 320px;
+  font-size: 0.85rem;
+}
+.theme-dark .wiki-content .infobox {
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background-color: rgba(255, 255, 255, 0.03);
+}
+
+.wiki-content .thumb {
+  margin: 1.25rem auto;
+  padding: 0.5rem;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 0.375rem;
+  background-color: rgba(0, 0, 0, 0.015);
+  max-width: 100%;
+}
+.wiki-content .tright {
+  float: right;
+  clear: right;
+  margin: 0 0 1.25rem 1.5rem;
+}
+.wiki-content .tleft {
+  float: left;
+  clear: left;
+  margin: 0 1.5rem 1.25rem 0;
+}
+.wiki-content .thumbcaption {
+  font-size: 0.8rem;
+  line-height: 1.4;
+  color: #78716c;
+  padding-top: 0.5rem;
+}
+.theme-dark .wiki-content .thumbcaption {
+  color: #a8a29e;
+}
+
+@media (max-width: 768px) {
+  .wiki-content .infobox,
+  .wiki-content .tright,
+  .wiki-content .tleft {
+    float: none;
+    margin: 1rem 0;
+    max-width: 100%;
+    width: 100%;
+  }
+}
+
+.wiki-content img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 0.25rem;
+}
+
+.wiki-content .mw-empty-elt,
+.wiki-content .noprint,
+.wiki-content .mw-editsection,
+.wiki-content .ambox,
+.wiki-content .navbox,
+.wiki-content #toc {
+  display: none !important;
+}
+
+/* Book Writer & Reader Sheet Styles */
+.paper-blanco {
+  background-image: none;
+}
+
+.paper-lineas {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0px,
+    transparent calc(var(--paper-line-height, 30px) - 1px),
+    var(--paper-line-color, rgba(120, 113, 108, 0.24)) calc(var(--paper-line-height, 30px) - 1px),
+    var(--paper-line-color, rgba(120, 113, 108, 0.24)) var(--paper-line-height, 30px)
+  );
+  background-attachment: local;
+}
+
+.paper-cuadricula {
+  background-image:
+    linear-gradient(to right, var(--paper-line-color, rgba(120, 113, 108, 0.2)) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--paper-line-color, rgba(120, 113, 108, 0.2)) 1px, transparent 1px);
+  background-size: 24px 24px;
+  background-attachment: local;
+}
+
