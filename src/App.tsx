@@ -894,14 +894,35 @@ export default function App() {
             {currentTab === 'search' && (
               <div>
                 {/* Hero Search Section - WWBOOKSCANR Authentic Look */}
-                <div className={`pt-12 pb-16 px-4 transition-colors ${
+                <div className={`pt-8 sm:pt-10 pb-14 px-4 transition-colors ${
                   isCrimson || isDark
                     ? 'text-white'
                     : isSepia
                     ? 'text-stone-900'
                     : 'text-stone-900'
                 }`}>
-                  <div className="max-w-4xl mx-auto text-center mb-8">
+                  <div className="max-w-4xl mx-auto text-center mb-6">
+                    {/* WWBOOKSCANR Official Hero Logo */}
+                    <div className="flex justify-center mb-4">
+                      <img
+                        src="/logo.webp"
+                        alt="Logo oficial de WWBOOKSCANR"
+                        className={`w-24 h-24 sm:w-28 sm:h-28 md:w-32 md:h-32 rounded-2xl object-cover border transition-transform duration-300 hover:scale-[1.03] ${
+                          isCrimson
+                            ? 'border-white/35 shadow-[0_0_28px_rgba(255,255,255,0.28)]'
+                            : isPurpleCyber
+                            ? 'border-fuchsia-400/50 shadow-[0_0_28px_rgba(217,70,239,0.4)]'
+                            : isInferno
+                            ? 'border-orange-400/50 shadow-[0_0_28px_rgba(249,115,22,0.4)]'
+                            : isBioCyber
+                            ? 'border-teal-400/50 shadow-[0_0_28px_rgba(45,212,191,0.4)]'
+                            : isDark
+                            ? 'border-white/25 shadow-[0_0_24px_rgba(255,255,255,0.16)]'
+                            : 'border-stone-300 shadow-lg'
+                        }`}
+                      />
+                    </div>
+
                     {/* WWBOOKSCANR Grand Logo */}
                     <h1 className={`font-instrument text-5xl sm:text-7xl md:text-8xl font-bold tracking-tight mb-2 ${titleGlowClass}`}>
                       WWBOOKSCANR

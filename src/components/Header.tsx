@@ -187,23 +187,23 @@ export const Header: React.FC<HeaderProps> = ({
               }}
               className="flex items-center gap-2.5 text-left whitespace-nowrap shrink-0 group focus:outline-none focus-visible:ring-2 focus-visible:ring-white rounded-lg p-1 cursor-pointer"
             >
-              <div
-                className={`w-8 h-8 rounded-lg flex items-center justify-center font-serif font-extrabold text-lg shadow-sm group-hover:scale-105 transition-transform ${
+              <img
+                src="/logo.webp"
+                alt="Logo oficial de WWBOOKSCANR"
+                className={`w-9 h-9 rounded-lg object-cover shrink-0 shadow-sm group-hover:scale-105 transition-transform border ${
                   isCrimson
-                    ? 'bg-white text-[#FF0033]'
+                    ? 'border-white/40'
                     : theme === 'cyber-purple' || theme === 'gameta'
-                    ? 'bg-fuchsia-500 text-white shadow-[0_0_12px_rgba(217,70,239,0.7)]'
+                    ? 'border-fuchsia-400/50 shadow-[0_0_12px_rgba(217,70,239,0.6)]'
                     : theme === 'inferno'
-                    ? 'bg-orange-500 text-white shadow-[0_0_12px_rgba(249,115,22,0.7)]'
+                    ? 'border-orange-400/50 shadow-[0_0_12px_rgba(249,115,22,0.6)]'
                     : theme === 'bio-cyber'
-                    ? 'bg-teal-400 text-[#021915] shadow-[0_0_12px_rgba(45,212,191,0.7)]'
+                    ? 'border-teal-400/50 shadow-[0_0_12px_rgba(45,212,191,0.6)]'
                     : isDark
-                    ? 'bg-stone-100 text-stone-900'
-                    : 'bg-stone-900 text-white'
+                    ? 'border-white/25'
+                    : 'border-stone-300'
                 }`}
-              >
-                W
-              </div>
+              />
               <span className="font-instrument font-bold text-xl tracking-tight leading-none">
                 WWBOOKSCANR
               </span>
